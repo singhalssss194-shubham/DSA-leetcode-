@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0923-3sum-with-multiplicity](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0923-3sum-with-multiplicity) |
 | [0941-valid-mountain-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1089-duplicate-zeros) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0217-contains-duplicate) |
 | [0923-3sum-with-multiplicity](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0923-3sum-with-multiplicity) |
 | [0977-squares-of-a-sorted-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1051-height-checker) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2363-merge-similar-items](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2363-merge-similar-items) |
 ## Tree
@@ -171,4 +173,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2154-keep-multiplying-found-values-by-two) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
