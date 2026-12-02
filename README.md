@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0234-palindrome-linked-list) |
+| [0707-design-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0707-design-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -183,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1051-height-checker) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
