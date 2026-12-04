@@ -8,19 +8,28 @@
  */
 class Solution {
 public:
-    ListNode *detectCycle(ListNode *head) {
-     set<ListNode*>st;
-     ListNode* temp=head;
-     while(temp!=NULL){
-        auto it=st.find(temp);
-        if(it==st.end()){
-            st.insert(temp);
-            temp=temp->next;
+    ListNode* detectCycle(ListNode* head) {
+        if (head == NULL)
+            return NULL;
+        ListNode* slow = head;
+        ListNode* fast = head;
+        int t = 0;
+        while (fast != NULL&&fast->next != NULL ) {
+            slow = slow->next;
+            fast = fast->next->next;
+            if (slow == fast) {
+                t = 1;
+                break;
+            }
         }
-        else{
-           return temp;
+        if (t == 0) {
+            return NULL;
         }
-     }
-     return temp;
+        ListNode* curr = head;
+        while (curr != slow) {
+            curr = curr->next;
+            slow = slow->next;
+        }
+        return curr;
     }
 };
