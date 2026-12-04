@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0234-palindrome-linked-list) |
 | [0707-design-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0707-design-linked-list) |
+| [0725-split-linked-list-in-parts](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0725-split-linked-list-in-parts) |
 ## Two Pointers
 |  |
 | ------- |
