@@ -28,16 +28,16 @@ public:
 
         ListNode* curr = slow->next;
         ListNode* prev = NULL;
-        ListNode* next = NULL;
+        
         while (curr != NULL) {
-            next = curr->next;
+            ListNode* next = curr->next;
             curr->next = prev;
             prev = curr;
             curr = next;
         }
 
         ListNode* temp = head;
-
+    
         while (prev != NULL) {
             if (temp->val != prev->val) {
                 return false;
