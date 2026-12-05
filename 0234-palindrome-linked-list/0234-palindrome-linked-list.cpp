@@ -11,26 +11,39 @@
 class Solution {
 public:
     bool isPalindrome(ListNode* head) {
-        ListNode* temp = head;
-        ListNode* head2 = NULL;
-        while (temp != NULL) {
-            ListNode* newnode = new ListNode(temp->val);
-            if (head2 == NULL) {
-                head2 = newnode;
-            } else {
-                newnode->next = head2;
-                head2 = newnode;
-            }
-            temp = temp->next;
+        // reach end of first half;
+        if (head->next == NULL) {
+            return true;
         }
-        ListNode* temp1 = head;
-        ListNode* temp2 = head2;
-        while (temp1 != NULL) {
-            if (temp1->val != temp2->val) {
+
+        ListNode* slow = head;
+        ListNode* fast = head->next;
+
+        //    now slow is pointing to the centre node of list
+        while (fast != nullptr && fast->next != NULL) {
+            slow = slow->next;
+            fast = fast->next->next;
+        }
+        //    reverse the next half List
+
+        ListNode* curr = slow->next;
+        ListNode* prev = NULL;
+        ListNode* next = NULL;
+        while (curr != NULL) {
+            next = curr->next;
+            curr->next = prev;
+            prev = curr;
+            curr = next;
+        }
+
+        ListNode* temp = head;
+
+        while (prev != NULL) {
+            if (temp->val != prev->val) {
                 return false;
             }
-            temp1 = temp1->next;
-            temp2 = temp2->next;
+            temp = temp->next;
+            prev = prev->next;
         }
         return true;
     }
