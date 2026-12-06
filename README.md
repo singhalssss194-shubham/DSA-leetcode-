@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0061-rotate-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0061-rotate-list) |
 | [0142-linked-list-cycle-ii](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0234-palindrome-linked-list) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0027-remove-element) |
+| [0061-rotate-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0160-intersection-of-two-linked-lists) |
