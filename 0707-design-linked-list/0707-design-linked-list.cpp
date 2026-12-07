@@ -1,150 +1,137 @@
 class Node {
 public:
-    int data;
+    int val;
     Node* next;
-    Node* prev;
+
     Node(int x) {
-        data = x;
-        next = nullptr;
-        prev = nullptr;
+        val = x;
+        next = NULL;
     }
 };
 class MyLinkedList {
 public:
     Node* start;
-    MyLinkedList() { start = nullptr; }
+    MyLinkedList() { start = NULL; }
 
-    int get(int index) {
+    int get(int idx) {
         int length = 0;
         Node* temp = start;
-        while (temp != nullptr) {
-            length++;
+        while (temp != NULL) {
             temp = temp->next;
+            length++;
         }
-        if (index >= length) {
+        if (idx >= length) {
             return -1;
         }
-
-        else {
-            int element = 0;
-            Node* tmp = start;
-            while (element < index) {
-                element++;
-                tmp = tmp->next;
-            }
-            return tmp->data;
+        if (idx == 0) {
+            return start->val;
         }
+        if (idx > 0) {
+            temp = start;
+            int element = 0;
+            while (element != idx) {
+                temp = temp->next;
+                element++;
+            }
+            return temp->val;
+        }
+
+        return {};
     }
 
     void addAtHead(int val) {
         Node* t = new Node(val);
+
         if (start == NULL) {
             start = t;
-        } else {
-            t->next = start;
-            start->prev = t;
-            start = t;
+            return;
         }
+        t->next = start;
+        start = t;
     }
 
     void addAtTail(int val) {
         Node* t = new Node(val);
+
         if (start == NULL) {
             start = t;
+            return;
+        }
+
+        Node* temp = start;
+        while (temp->next != NULL) {
+            temp = temp->next;
+        }
+        temp->next = t;
+    }
+
+    void addAtIndex(int idx, int val) {
+        int length = 0;
+        Node* temp = start;
+        while (temp != NULL) {
+            temp = temp->next;
+            length++;
+        }
+        if (idx > length) {
+            return;
         } else {
-            Node* temp = start;
-            while (temp->next != NULL) {
-                temp = temp->next;
+            Node* t = new Node(val);
+            if (idx == 0 && length == 0) {
+                start = t;
+                return;
+            } else if (idx == 0 && length > 0) {
+                t->next = start;
+                start = t;
+            } else if (idx == length) {
+                Node* temp = start;
+                while (temp->next != NULL) {
+                    temp = temp->next;
+                }
+                temp->next = t;
+            } else {
+                temp = start;
+                while (idx != 1) {
+                    idx--;
+                    temp = temp->next;
+                }
+                t->next = temp->next;
+                temp->next = t;
             }
-            temp->next = t;
-            t->prev = temp;
         }
     }
 
-    void addAtIndex(int index, int val) {
-    int length = 0;
-    Node* temp = start;
-
-    while (temp != NULL) {
-        length++;
-        temp = temp->next;
+    void deleteAtIndex(int idx) {
+        Node* temp = start;
+        int length = 0;
+        while (temp != NULL) {
+            temp = temp->next;
+            length++;
+        }
+        if (idx >= length) {
+            return;
+        }
+        if (idx == 0) {
+            start = start->next;
+            return;
+        } else if (idx == length - 1) {
+            temp = start;
+            while (temp->next->next != NULL) {
+                temp = temp->next;
+            }
+            temp->next = NULL;
+        } else {
+            temp = start;
+            Node* prev = NULL;
+            int element = 0;
+            while (element != idx) {
+                prev = temp;
+                temp = temp->next;
+                element++;
+            }
+            prev->next = temp->next;
+            temp->next = NULL;
+        }
     }
-
-    if (index < 0 || index > length) {
-        return;
-    }
-
-    if (index == 0) {
-        addAtHead(val);
-        return;
-    }
-
-    if (index == length) {
-        addAtTail(val);
-        return;
-    }
-
-    Node* t = new Node(val);
-    Node* tmp = start;
-
-    int element = 0;
-
-    while (element < index) {
-        tmp = tmp->next;
-        element++;
-    }
-
-    t->next = tmp;
-    t->prev = tmp->prev;
-
-    tmp->prev->next = t;
-    tmp->prev = t;
-}
-
-    void deleteAtIndex(int index) {
-
-    int length = 0;
-    Node* temp = start;
-
-    while (temp != NULL) {
-        length++;
-        temp = temp->next;
-    }
-
-    if (index < 0 || index >= length) {
-        return;
-    }
-
-    int idx = 0;
-    Node* tmp = start;
-
-    while (idx < index) {
-        tmp = tmp->next;
-        idx++;
-    }
-
-    if (length == 1) {
-        start = NULL;
-        delete tmp;
-    }
-
-    else if (index == 0) {
-        start = start->next;
-        start->prev = NULL;
-        delete tmp;
-    }
-
-    else if (index == length - 1) {
-        tmp->prev->next = NULL;
-        delete tmp;
-    }
-
-    else {
-        tmp->prev->next = tmp->next;
-        tmp->next->prev = tmp->prev;
-        delete tmp;
-    }
-}
 };
 
 /**
