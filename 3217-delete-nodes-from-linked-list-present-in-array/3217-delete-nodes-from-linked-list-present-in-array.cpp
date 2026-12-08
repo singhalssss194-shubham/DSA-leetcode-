@@ -13,7 +13,7 @@ public:
     ListNode* modifiedList(vector<int>& nums, ListNode* head) {
         ListNode* temp = head;
         ListNode* prev = NULL;
-          set<int>st;
+          unordered_set<int>st;
           for(int i=0;i<nums.size();i++){
             st.insert(nums[i]);
           }
