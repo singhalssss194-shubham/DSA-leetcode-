@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0217-contains-duplicate) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0561-array-partition](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0561-array-partition) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0923-3sum-with-multiplicity](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0923-3sum-with-multiplicity) |
 | [0941-valid-mountain-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0941-valid-mountain-array) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0217-contains-duplicate) |
+| [0561-array-partition](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0561-array-partition) |
 | [0923-3sum-with-multiplicity](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0923-3sum-with-multiplicity) |
 | [0977-squares-of-a-sorted-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1051-height-checker) |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0561-array-partition) |
 | [1051-height-checker](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1051-height-checker) |
 ## Bubble Sort
 |  |
@@ -220,4 +223,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0209-minimum-size-subarray-sum) |
 | [2256-minimum-average-difference](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2256-minimum-average-difference) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
