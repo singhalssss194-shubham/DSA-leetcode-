@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0018-4sum](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0027-remove-element) |
+| [0054-spiral-matrix](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0189-rotate-array) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0054-spiral-matrix) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Counting Sort
@@ -227,4 +229,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0561-array-partition) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
