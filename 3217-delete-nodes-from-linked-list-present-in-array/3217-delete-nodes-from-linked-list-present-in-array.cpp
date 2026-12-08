@@ -13,14 +13,13 @@ public:
     ListNode* modifiedList(vector<int>& nums, ListNode* head) {
         ListNode* temp = head;
         ListNode* prev = NULL;
-          unordered_set<int>st;
-          for(int i=0;i<nums.size();i++){
-            st.insert(nums[i]);
-          }
+        unordered_map<int, int> st;
+        for (int i = 0; i < nums.size(); i++) {
+            st[nums[i]]++;
+        }
         while (temp != NULL) {
             int x = temp->val;
-            auto it = st.find(x);
-            if (it != st.end()) {
+            if (st[x] > 0) {
                 if (temp == head) {
                     head = head->next;
                 } else if (temp->next == NULL) {
