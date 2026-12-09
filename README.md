@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0328-odd-even-linked-list) |
 | [0707-design-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0707-design-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0725-split-linked-list-in-parts) |
+| [1367-linked-list-in-binary-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1367-linked-list-in-binary-tree) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Two Pointers
 |  |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0700-search-in-a-binary-search-tree) |
+| [1367-linked-list-in-binary-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1367-linked-list-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0700-search-in-a-binary-search-tree) |
+| [1367-linked-list-in-binary-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1367-linked-list-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -178,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0145-binary-tree-postorder-traversal) |
+| [1367-linked-list-in-binary-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1367-linked-list-in-binary-tree) |
 ## Ordered Set
 |  |
 | ------- |
