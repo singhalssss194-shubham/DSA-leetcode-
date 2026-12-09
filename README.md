@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2256-minimum-average-difference](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2363-merge-similar-items](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2363-merge-similar-items) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0923-3sum-with-multiplicity](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0923-3sum-with-multiplicity) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2301-match-substring-after-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2363-merge-similar-items](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2363-merge-similar-items) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Math
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1021-remove-outermost-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1812-determine-color-of-a-chessboard-square) |
+| [2301-match-substring-after-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
@@ -236,4 +239,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0054-spiral-matrix) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
