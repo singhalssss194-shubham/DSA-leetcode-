@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0707-design-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0707-design-linked-list) |
 | [0725-split-linked-list-in-parts](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0725-split-linked-list-in-parts) |
 | [1367-linked-list-in-binary-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1367-linked-list-in-binary-tree) |
+| [2326-spiral-matrix-iv](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2326-spiral-matrix-iv) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Two Pointers
 |  |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2301-match-substring-after-replacement) |
+| [2326-spiral-matrix-iv](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2326-spiral-matrix-iv) |
 | [2363-merge-similar-items](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2363-merge-similar-items) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0054-spiral-matrix) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2295-replace-elements-in-an-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2295-replace-elements-in-an-array) |
+| [2326-spiral-matrix-iv](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2326-spiral-matrix-iv) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Counting Sort
 |  |
@@ -246,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0054-spiral-matrix) |
+| [2326-spiral-matrix-iv](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2326-spiral-matrix-iv) |
 ## String Matching
 |  |
 | ------- |
