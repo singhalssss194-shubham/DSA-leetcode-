@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2256-minimum-average-difference](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2363-merge-similar-items](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2363-merge-similar-items) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0923-3sum-with-multiplicity](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0923-3sum-with-multiplicity) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2295-replace-elements-in-an-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2363-merge-similar-items](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2363-merge-similar-items) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0054-spiral-matrix) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2295-replace-elements-in-an-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Counting Sort
 |  |
