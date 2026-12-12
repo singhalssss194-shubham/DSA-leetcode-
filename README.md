@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0029-divide-two-integers) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Simulation
 |  |
 | ------- |
