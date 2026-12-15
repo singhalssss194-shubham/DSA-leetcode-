@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0884-uncommon-words-from-two-sentences](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0923-3sum-with-multiplicity](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0923-3sum-with-multiplicity) |
+| [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2154-keep-multiplying-found-values-by-two) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0071-simplify-path) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1021-remove-outermost-parentheses](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1021-remove-outermost-parentheses) |
+| [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1812-determine-color-of-a-chessboard-square) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0029-divide-two-integers) |
 | [1310-xor-queries-of-a-subarray](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1310-xor-queries-of-a-subarray) |
+| [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
@@ -263,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0209-minimum-size-subarray-sum) |
 | [1310-xor-queries-of-a-subarray](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1310-xor-queries-of-a-subarray) |
+| [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [2256-minimum-average-difference](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2256-minimum-average-difference) |
 ## Greedy
 |  |
