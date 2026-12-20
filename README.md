@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0234-palindrome-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1021-remove-outermost-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Recursion
 |  |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2104-sum-of-subarray-ranges) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2256-minimum-average-difference](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2295-replace-elements-in-an-array) |
@@ -296,4 +298,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
