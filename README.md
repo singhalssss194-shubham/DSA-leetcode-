@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2326-spiral-matrix-iv](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2326-spiral-matrix-iv) |
 | [2363-merge-similar-items](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2363-merge-similar-items) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
+| [2614-prime-in-diagonal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2614-prime-in-diagonal) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1812-determine-color-of-a-chessboard-square](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1925-count-square-sum-triples](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1925-count-square-sum-triples) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2165-smallest-value-of-the-rearranged-number) |
+| [2614-prime-in-diagonal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2614-prime-in-diagonal) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3270-find-the-key-of-the-numbers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3270-find-the-key-of-the-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [2614-prime-in-diagonal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2614-prime-in-diagonal) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Euclidean Algorithm
 |  |
@@ -300,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0054-spiral-matrix) |
 | [2326-spiral-matrix-iv](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2326-spiral-matrix-iv) |
+| [2614-prime-in-diagonal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2614-prime-in-diagonal) |
 ## String Matching
 |  |
 | ------- |
