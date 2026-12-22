@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0326-power-of-three) |
 | [2094-finding-3-digit-even-numbers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3483-unique-3-digit-even-numbers) |
 ## Array
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0189-rotate-array) |
+| [0326-power-of-three](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0326-power-of-three) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1812-determine-color-of-a-chessboard-square) |
