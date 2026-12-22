@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0234-palindrome-linked-list) |
 | [2094-finding-3-digit-even-numbers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
+| [3483-unique-3-digit-even-numbers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3483-unique-3-digit-even-numbers) |
 ## Array
 |  |
 | ------- |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 | [2614-prime-in-diagonal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2614-prime-in-diagonal) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3483-unique-3-digit-even-numbers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2363-merge-similar-items](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2363-merge-similar-items) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3483-unique-3-digit-even-numbers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3483-unique-3-digit-even-numbers) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1925-count-square-sum-triples](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1925-count-square-sum-triples) |
 | [2094-finding-3-digit-even-numbers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2094-finding-3-digit-even-numbers) |
+| [3483-unique-3-digit-even-numbers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3483-unique-3-digit-even-numbers) |
 ## Bit Manipulation
 |  |
 | ------- |
