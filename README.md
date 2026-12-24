@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0029-divide-two-integers) |
 | [0066-plus-one](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0326-power-of-three) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0319-bulb-switcher) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 ## Dynamic Programming
 |  |
