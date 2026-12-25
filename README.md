@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0326-power-of-three) |
+| [0672-bulb-switcher-ii](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1812-determine-color-of-a-chessboard-square) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0672-bulb-switcher-ii](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [1367-linked-list-in-binary-tree](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1367-linked-list-in-binary-tree) |
 ## Ordered Set
 |  |
@@ -269,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0029-divide-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0672-bulb-switcher-ii) |
 | [1310-xor-queries-of-a-subarray](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1310-xor-queries-of-a-subarray) |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
