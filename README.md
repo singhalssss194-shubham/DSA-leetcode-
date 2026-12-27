@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3270-find-the-key-of-the-numbers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3270-find-the-key-of-the-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2326-spiral-matrix-iv](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2326-spiral-matrix-iv) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
