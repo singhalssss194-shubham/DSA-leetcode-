@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1812-determine-color-of-a-chessboard-square](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1925-count-square-sum-triples](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/1925-count-square-sum-triples) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2165-smallest-value-of-the-rearranged-number) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2614-prime-in-diagonal](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2614-prime-in-diagonal) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3270-find-the-key-of-the-numbers](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/3270-find-the-key-of-the-numbers) |
@@ -347,4 +348,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2104-sum-of-subarray-ranges) |
+## Geometry
+|  |
+| ------- |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 <!---LeetCode Topics End-->
