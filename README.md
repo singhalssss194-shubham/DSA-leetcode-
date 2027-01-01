@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0209-minimum-size-subarray-sum](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0278-first-bad-version) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -358,4 +359,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/singhalssss194-shubham/DSA-leetcode-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
